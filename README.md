@@ -4,6 +4,7 @@
 ![status](https://img.shields.io/badge/status-pilot%20%2B%20data%20siap-orange)
 ![data](https://img.shields.io/badge/data-ERA5%200.25%C2%B0%201991--2024-blue)
 ![bahasa](https://img.shields.io/badge/bahasa-Indonesia-red)
+[![lisensi](https://img.shields.io/badge/lisensi-MIT-green)](LICENSE)
 
 > *"Berapa curah hujan Jabodetabek pada Januari 2020?"*
 > Tanya ke LLM, jawabannya terdengar yakin. Tapi angkanya benar atau karangan?
@@ -140,6 +141,10 @@ Riset terdekat lengkapnya ada di [`docs/rencana-riset.md`](docs/rencana-riset.md
 **Status: early work in progress.** What exists so far is a research plan, a 6-question end-to-end pilot, and a daily ERA5 "cube" for Indonesia (1991–2024, 2 m temperature + precipitation, WIB calendar days) that passes five sanity checks, including an exact match with the pilot answers computed by independent code. The pilot's no-tool baseline scored 2/6 within tolerance, but the answering model also wrote the questions, so that number is not a result. Key early finding: ERA5's nearest grid cell shows 53 mm for the 1 January 2020 Jakarta flood day, while the BMKG Halim gauge recorded 377 mm, so every question is explicitly "according to ERA5". Similar global benchmarks exist (TerraBench, Zephyrus); this one focuses on Indonesia.
 
 Large NetCDF data is not committed; scripts rebuild it from the public ARCO-ERA5 store without an account.
+
+## Lisensi
+
+Kode di repo ini memakai lisensi [MIT](LICENSE). Data dan hasil turunan ERA5 tetap mengikuti syarat lisensi Copernicus, termasuk atribusi di bagian *Sumber data dan sitasi* di atas.
 
 ## Penulis
 
