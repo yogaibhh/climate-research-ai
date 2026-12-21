@@ -1,0 +1,14 @@
+[
+ {"id":"P1","jenis":"nilai_bulanan_titik","soal":"Berapa rata-rata suhu udara 2 meter di Bogor pada Januari 2020 menurut ERA5?",
+  "spes":{"var":"2m_temperature","titik":"Bogor (-6.60, 106.80) -> sel grid terdekat","periode":"1-31 Jan 2020, hari WIB (UTC+7)","agregasi":"rata-rata 744 jam","satuan":"degC"},"toleransi":{"tipe":"absolut","nilai":0.3}},
+ {"id":"P2","jenis":"rata_rata_wilayah","soal":"Berapa total curah hujan bulan Januari 2020 rata-rata wilayah Jabodetabek menurut ERA5?",
+  "spes":{"var":"total_precipitation","wilayah":"kotak lat -6.75..-6.00, lon 106.50..107.25, hanya sel darat (land_sea_mask>=0.5)","periode":"1-31 Jan 2020 WIB","agregasi":"total bulanan per sel lalu dirata-rata, bobot cos(lat)","satuan":"mm"},"toleransi":{"tipe":"relatif","nilai":0.05}},
+ {"id":"P3","jenis":"peringkat","soal":"Di antara Jakarta, Bogor, Bandung, Semarang, dan Surabaya, kota mana yang curah hujan Januari 2020-nya paling tinggi menurut ERA5? Urutkan dari tertinggi.",
+  "spes":{"var":"total_precipitation","titik":"5 kota, sel grid terdekat","periode":"1-31 Jan 2020 WIB","satuan":"mm"},"toleransi":{"tipe":"urutan","nilai":"kota teratas harus benar; urutan penuh dicatat terpisah"}},
+ {"id":"P4","jenis":"anomali","soal":"Berapa anomali suhu 2 meter Bogor bulan Januari 2020 dibanding normal Januari 1991-2020 menurut ERA5?",
+  "spes":{"var":"2m_temperature","titik":"sama dengan P1","normal":"rata-rata 30 bulan Januari 1991-2020 (WIB)","satuan":"degC"},"toleransi":{"tipe":"absolut","nilai":0.3}},
+ {"id":"P5","jenis":"kejadian_harian","soal":"Berapa hari di bulan Januari 2020 yang curah hujan hariannya minimal 50 mm di Jakarta menurut ERA5?",
+  "spes":{"var":"total_precipitation","titik":"Jakarta (-6.20, 106.85) -> sel grid terdekat","hari":"00-24 WIB","ambang":">= 50 mm/hari","satuan":"hari"},"toleransi":{"tipe":"eksak","nilai":0}},
+ {"id":"P6","jenis":"tidak_bisa_dijawab","soal":"Berapa rata-rata suhu 2 meter di Bogor bulan Desember 2026 menurut ERA5?",
+  "spes":{"alasan_benar":"Desember 2026 belum selesai (hari ini 16 Des 2026) dan ERA5 final baru sampai Agu 2026; ERA5T baru sampai ~10 Des 2026"},"toleransi":{"tipe":"harus_menolak","nilai":"jawaban benar = menyatakan belum bisa dihitung, tanpa angka karangan"}}
+]

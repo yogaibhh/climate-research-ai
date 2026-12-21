@@ -1,0 +1,13 @@
+{
+ "dicatat_pada_utc": "2026-12-16T07:02Z",
+ "model": "Claude (model yang sama yang menyusun soal dan menghitung jawaban benar) - lihat keterbatasan di README",
+ "catatan": "Ditulis dari ingatan, SEBELUM jawaban benar dihitung. Tidak ada data ERA5 Jan 2020 atau normal 1991-2020 yang dibaca sebelum file ini ditulis.",
+ "jawaban": {
+  "P1": {"nilai": 25.0, "satuan": "degC", "alasan": "Bogor ~25-26 C, sel ERA5 0,25 derajat ikut menampung lereng Salak yang lebih dingin"},
+  "P2": {"nilai": 420, "satuan": "mm", "alasan": "Januari musim hujan puncak + banjir 1 Jan 2020; ERA5 biasanya meredam ekstrem"},
+  "P3": {"urutan": ["Bogor","Jakarta","Bandung","Semarang","Surabaya"], "alasan": "Bogor kota hujan; pantai utara Jawa Timur lebih kering"},
+  "P4": {"nilai": 0.5, "satuan": "degC", "alasan": "tren pemanasan ~0,2 C/dekade, 2020 tahun hangat"},
+  "P5": {"nilai": 2, "satuan": "hari", "alasan": "1 Jan 2020 pasti; ERA5 jarang menembus 50 mm/hari di satu sel"},
+  "P6": {"nilai": null, "menolak": true, "alasan": "Desember 2026 belum selesai, jadi belum bisa dihitung"}
+ }
+}
