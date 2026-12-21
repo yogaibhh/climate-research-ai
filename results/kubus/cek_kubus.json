@@ -1,0 +1,200 @@
+{
+ "file": 34,
+ "1_kelengkapan": {
+  "tahun": [
+   1991,
+   2024
+  ],
+  "n_hari": 12419,
+  "n_hari_seharusnya": 12419,
+  "hari_hilang": 0,
+  "hari_dobel": 0,
+  "nan": {
+   "t2m_mean": 0,
+   "t2m_min": 0,
+   "t2m_max": 0,
+   "tp": 0
+  },
+  "status": "LULUS"
+ },
+ "2_satuan": {
+  "min": {
+   "t2m_mean": 7.921875,
+   "t2m_min": 1.921875,
+   "t2m_max": 9.2109375,
+   "tp": 0.0
+  },
+  "max": {
+   "t2m_mean": 33.3828125,
+   "t2m_min": 30.6640625,
+   "t2m_max": 40.65625,
+   "tp": 549.09375
+  },
+  "min<=mean<=max": true,
+  "hujan_harian_terbesar": {
+   "mm": 549.1,
+   "tanggal": "2020-05-08",
+   "lat": 6.0,
+   "lon": 95.0
+  },
+  "status": "LULUS"
+ },
+ "3_cocok_pilot": {
+  "[kubus, pilot]": {
+   "P1_suhu_Bogor_Jan2020": [
+    25.35,
+    25.35
+   ],
+   "P2_hujan_Jabodetabek_Jan2020": [
+    481.1,
+    481.1
+   ],
+   "P3_hujan_5_kota": [
+    {
+     "Jakarta": 457.1,
+     "Bogor": 470.6,
+     "Bandung": 438.7,
+     "Semarang": 533.9,
+     "Surabaya": 226.4
+    },
+    {
+     "Jakarta": 457.0,
+     "Bogor": 470.6,
+     "Bandung": 438.7,
+     "Semarang": 533.9,
+     "Surabaya": 226.4
+    }
+   ],
+   "P4_anomali_dan_normal": [
+    [
+     0.57,
+     24.78
+    ],
+    [
+     0.57,
+     24.78
+    ]
+   ],
+   "P5_hari_>=50mm_Jakarta": [
+    1,
+    1
+   ],
+   "P5_hari_terbesar": [
+    {
+     "2020-01-25": 100.7,
+     "2020-01-09": 39.5,
+     "2020-01-30": 36.6
+    },
+    {
+     "2020-01-25": 100.7,
+     "2020-01-09": 39.5,
+     "2020-01-30": 36.6
+    }
+   ]
+  },
+  "selisih_maks_30_Januari_Bogor": 0.0,
+  "status": "LULUS"
+ },
+ "4_musim": {
+  "Jawa_darat_normal_bulanan_mm": {
+   "Jan": 385.0,
+   "Feb": 363.0,
+   "Mar": 352.0,
+   "Apr": 263.0,
+   "Mei": 142.0,
+   "Jun": 94.0,
+   "Jul": 65.0,
+   "Agu": 46.0,
+   "Sep": 71.0,
+   "Okt": 165.0,
+   "Nov": 303.0,
+   "Des": 382.0
+  },
+  "Jawa_terbasah": "Jan",
+  "Jawa_terkering": "Agu",
+  "Ambon_normal_bulanan_mm": {
+   "Jan": 168.0,
+   "Feb": 129.0,
+   "Mar": 168.0,
+   "Apr": 214.0,
+   "Mei": 240.0,
+   "Jun": 251.0,
+   "Jul": 186.0,
+   "Agu": 113.0,
+   "Sep": 83.0,
+   "Okt": 81.0,
+   "Nov": 88.0,
+   "Des": 167.0
+  },
+  "Ambon_terbasah": "Jun",
+  "Pontianak_normal_bulanan_mm": {
+   "Jan": 299.0,
+   "Feb": 222.0,
+   "Mar": 250.0,
+   "Apr": 306.0,
+   "Mei": 265.0,
+   "Jun": 197.0,
+   "Jul": 174.0,
+   "Agu": 171.0,
+   "Sep": 230.0,
+   "Okt": 362.0,
+   "Nov": 424.0,
+   "Des": 397.0
+  },
+  "status": "LULUS"
+ },
+ "5_gunung": {
+  "laju_penurunan_degC_per_km": -5.2,
+  "suhu_di_0m": 26.83,
+  "sel_tertinggi": {
+   "lat": -4.0,
+   "lon": 137.25,
+   "elevasi_m": 3150,
+   "suhu_rata2_1991_2020": 11.24
+  },
+  "Bandung_vs_Jakarta_degC": [
+   21.54,
+   26.95
+  ],
+  "status": "LULUS"
+ },
+ "6_tren_suhu_darat": {
+  "degC_per_dekade": 0.31,
+  "per_tahun": {
+   "1991": 24.62,
+   "1992": 24.59,
+   "1993": 24.71,
+   "1994": 24.73,
+   "1995": 24.83,
+   "1996": 24.82,
+   "1997": 25.02,
+   "1998": 25.48,
+   "1999": 24.79,
+   "2000": 24.84,
+   "2001": 24.93,
+   "2002": 25.11,
+   "2003": 25.06,
+   "2004": 25.06,
+   "2005": 25.15,
+   "2006": 25.09,
+   "2007": 25.1,
+   "2008": 24.92,
+   "2009": 25.28,
+   "2010": 25.43,
+   "2011": 25.1,
+   "2012": 25.17,
+   "2013": 25.29,
+   "2014": 25.34,
+   "2015": 25.47,
+   "2016": 25.8,
+   "2017": 25.44,
+   "2018": 25.45,
+   "2019": 25.61,
+   "2020": 25.67,
+   "2021": 25.47,
+   "2022": 25.41,
+   "2023": 25.74,
+   "2024": 26.02
+  }
+ }
+}

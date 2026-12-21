@@ -1,0 +1,3 @@
+# Untuk skor.py dan gambar README saja (tanpa internet, tanpa data besar)
+pandas
+matplotlib

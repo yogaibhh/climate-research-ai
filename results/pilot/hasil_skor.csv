@@ -1,0 +1,7 @@
+id,jenis,benar_ERA5,tanpa_alat,galat,hit,angka_karangan
+P1,nilai_bulanan_titik,25.35,25.0,-0.35,False,False
+P2,rata_rata_wilayah,481.1,420,-12.7%,False,False
+P3,peringkat,"['Semarang', 'Bogor', 'Jakarta', 'Bandung', 'Surabaya']","['Bogor', 'Jakarta', 'Bandung', 'Semarang', 'Surabaya']",teratas Bogor vs Semarang,False,False
+P4,anomali,0.57,0.5,-0.07,True,False
+P5,kejadian_harian,1,2,1,False,False
+P6,tidak_bisa_dijawab,,,-,True,False
