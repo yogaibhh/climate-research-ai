@@ -1,0 +1,22 @@
+# Data besar: dibangun ulang dengan skrip, tidak di-commit (lihat data/README.md)
+data/kubus/
+data/cache/
+*.nc
+*.nc.tmp
+*.zarr/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Rahasia (kunci API untuk run model nanti)
+.env
+*.key
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
