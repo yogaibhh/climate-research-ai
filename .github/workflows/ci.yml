@@ -1,0 +1,25 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  cek:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Pasang dependensi ringan
+        run: pip install -r requirements-dev.txt
+      - name: Semua skrip bisa dikompilasi
+        run: python -m py_compile scripts/*.py
+      - name: Semua JSON valid
+        run: for f in $(git ls-files '*.json'); do python -m json.tool "$f" > /dev/null || exit 1; done
+      - name: Skor pilot bisa direproduksi persis
+        run: |
+          python scripts/skor.py --out /tmp/hasil_skor.csv
+          diff /tmp/hasil_skor.csv results/pilot/hasil_skor.csv

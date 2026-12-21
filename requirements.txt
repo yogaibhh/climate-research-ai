@@ -1,0 +1,10 @@
+# Skrip data dan jawaban benar (ground_truth.py, cek_sensitivitas.py, bangun_kubus.py, cek_kubus.py)
+numpy
+pandas
+xarray
+zarr
+gcsfs
+netcdf4
+numcodecs
+lz4
+dask
